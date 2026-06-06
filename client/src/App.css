@@ -1,0 +1,61 @@
+.checkout {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  box-sizing: border-box;
+  margin: 0 16px;
+  max-width: 360px;
+  padding: 24px;
+  width: 100%;
+}
+
+.checkout h1 {
+  color: #111827;
+  font-size: 28px;
+  line-height: 1.2;
+  margin: 0 0 24px;
+}
+
+.checkout label {
+  color: #374151;
+  display: block;
+  font-weight: 700;
+  margin-bottom: 8px;
+  text-align: left;
+}
+
+.checkout input,
+.checkout button {
+  border-radius: 6px;
+  box-sizing: border-box;
+  display: block;
+  font-size: 16px;
+  padding: 12px;
+  width: 100%;
+}
+
+.checkout input {
+  border: 1px solid #d1d5db;
+  color: #111827;
+}
+
+.checkout button {
+  background: #2563eb;
+  border: 0;
+  color: #ffffff;
+  cursor: pointer;
+  font-weight: 700;
+  margin-top: 16px;
+}
+
+.checkout button:disabled {
+  cursor: wait;
+  opacity: 0.7;
+}
+
+.status {
+  color: #374151;
+  margin: 16px 0 0;
+  min-height: 24px;
+  overflow-wrap: anywhere;
+}
